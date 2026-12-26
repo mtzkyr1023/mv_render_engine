@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="mv_render_backend/mv_render_backend.vcxproj" Id="9ff57122-7e6b-4fc8-b1bc-da8a502421da" />
+</Solution>
